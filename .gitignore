@@ -1,0 +1,15 @@
+# Ignore all node_modules everywhere
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Ignore all environment variables everywhere
+.env
+client/.env
+server/.env
+
+# Ignore frontend build output
+client/dist/
+
+# Ignore Mac system files (if applicable)
+.DS_Store
